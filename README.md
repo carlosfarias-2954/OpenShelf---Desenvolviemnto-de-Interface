@@ -4,7 +4,7 @@ Biblioteca virtual feita só com **HTML, CSS e JavaScript**, com busca, listas p
 
 > Projeto acadêmico da disciplina de Desenvolvimento de Interfaces. A interface foi inspirada na Biblioteca Virtual da Pearson e desenvolvida com apoio de IA (Vibe Coding).
 
-![Tela inicial do OpenShelf](docs/tela-inicial.png)
+![Tela inicial do OpenShelf](https://carlosfarias-2954.github.io/OpenShelf---Desenvolviemnto-de-Interface/)
 
 ## ✨ Funcionalidades
 
